@@ -60,6 +60,17 @@ An enterprise-grade **Smart City Operating System** featuring a procedural 3D We
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SurbhiAgarwal1&show_icons=true&rank_icon=github&hide=issues&bg_color=0d1117&title_color=ffffff&text_color=e6edf3&icon_color=4ade80&ring_color=e6edf3&border_color=1f242c&border_radius=10" alt="Surbhi Agarwal's GitHub Stats" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=SurbhiAgarwal1&background=0d1117&border=1f242c&border_radius=10&ring=fb8c00&fire=fb8c00&currStreakLabel=fb8c00&currStreakNum=ffffff&sideNums=ffffff&sideLabels=e6edf3&dates=8b949e&stroke=30363d" alt="Surbhi Agarwal's GitHub Streak" />
+</p>
+
+<br/>
+
+---
+
 <div align="center">
 
 ## ✨ Tech Stacks ✨
@@ -137,16 +148,6 @@ An enterprise-grade **Smart City Operating System** featuring a procedural 3D We
 
 <br/>
 </details>
-
----
-
-## 📊 GitHub Stats
-
-
-  <img height="180" src="https://streak-stats.demolab.com/?user=SurbhiAgarwal1&background=0d1117&border=1f242c&border_radius=10&ring=fb8c00&fire=fb8c00&currStreakLabel=fb8c00&currStreakNum=ffffff&sideNums=ffffff&sideLabels=e6edf3&dates=8b949e&stroke=30363d" alt="Surbhi Agarwal's GitHub Streak" />
-</p>
-
-<br/>
 
 ---
 
